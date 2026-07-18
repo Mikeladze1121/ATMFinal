@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "67zH9kx8Q6o=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\KUPATA\\Downloads\\ATMSolution\\ATMSimulator.DataAccess\\ATMSimulator.DataAccess.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\KUPATA\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\KUPATA\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.28\\microsoft.netcore.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\KUPATA\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.28\\microsoft.windowsdesktop.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\KUPATA\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.28\\microsoft.aspnetcore.app.ref.8.0.28.nupkg.sha512"
+  ],
+  "logs": []
+}

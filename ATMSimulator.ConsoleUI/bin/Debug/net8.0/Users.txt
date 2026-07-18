@@ -1,0 +1,3 @@
+ID|Username|PasswordHash|Role|Balance
+1001|admin|$2a$11$TRxVfPnaF9pLEv2Z8K1fLu/5IbmoyImzJYTVAr8XxBAPsg.NBc4kG|Admin|0
+1002|gigi|$2a$11$H.2qXnevDbbE93JODz5owOuyW8gavwEz0LpoHT4Lq8dMeD8zehCaC|Client|198000

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ATMSimulator.Core/1.0.0": {
+        "runtime": {
+          "ATMSimulator.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ATMSimulator.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

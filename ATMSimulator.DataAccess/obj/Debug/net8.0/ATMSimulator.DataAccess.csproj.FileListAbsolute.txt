@@ -1,0 +1,15 @@
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\bin\Debug\net8.0\ATMSimulator.DataAccess.deps.json
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\bin\Debug\net8.0\ATMSimulator.DataAccess.dll
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\bin\Debug\net8.0\ATMSimulator.DataAccess.pdb
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\bin\Debug\net8.0\ATMSimulator.Core.dll
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\bin\Debug\net8.0\ATMSimulator.Core.pdb
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\ATMSimulator.DataAccess.csproj.AssemblyReference.cache
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\ATMSimulator.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\ATMSimulator.DataAccess.AssemblyInfoInputs.cache
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\ATMSimulator.DataAccess.AssemblyInfo.cs
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\ATMSimulator.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\ATMSimul.7709F9D0.Up2Date
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\ATMSimulator.DataAccess.dll
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\refint\ATMSimulator.DataAccess.dll
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\ATMSimulator.DataAccess.pdb
+C:\Users\KUPATA\Downloads\ATMSolution\ATMSimulator.DataAccess\obj\Debug\net8.0\ref\ATMSimulator.DataAccess.dll
